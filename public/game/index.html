@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Space Huggers - Game</title>
+  <style>html,body{height:100%;margin:0;background:#000}#game-root{width:100%;height:100%}</style>
+</head>
+<body>
+  <div id="game-root"></div>
+
+  <!-- Engine and game scripts (order matters) -->
+  <script src="engine/engineUtil.js"></script>
+  <script src="engine/engineDebug.js"></script>
+  <script src="engine/engine.js"></script>
+  <script src="engine/engineObject.js"></script>
+  <script src="engine/engineWebGL.js"></script>
+  <script src="engine/engineDraw.js"></script>
+  <script src="engine/engineInput.js"></script>
+  <script src="engine/engineAudio.js"></script>
+  <script src="engine/engineTileLayer.js"></script>
+  <script src="engine/engineParticle.js"></script>
+
+  <script src="../game/appObjects.js"></script>
+  <script src="../game/appCharacters.js"></script>
+  <script src="../game/appEffects.js"></script>
+  <script src="../game/appLevel.js"></script>
+  <script src="../game/app.js"></script>
+
+  <noscript>Necesitas habilitar JavaScript para jugar.</noscript>
+</body>
+</html>
