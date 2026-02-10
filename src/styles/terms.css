@@ -1,89 +1,163 @@
-/* Estilos específicos para la página de verificación de código */
+/* Estilos para la página de Términos y Condiciones */
 
-.verify-card {
-  max-width: 450px;
-}
-
-.code-inputs {
+.terms-container {
+  min-height: 100vh;
   display: flex;
-  justify-content: center;
-  gap: 10px;
-  margin-bottom: 25px;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  position: relative;
+  overflow-y: auto;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
-.code-input {
-  width: 55px;
-  height: 65px;
+.terms-container .header {
   text-align: center;
-  font-size: 28px;
-  font-weight: bold;
-  border: 2px solid rgba(255, 77, 109, 0.3);
-  background: rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+.terms-container .header h1 {
+  font-size: 2.5rem;
   color: #ff6b8b;
-  border-radius: 10px;
-  transition: all 0.3s ease;
-  padding: 0;
-}
-
-.code-input:focus {
-  outline: none;
-  border-color: #ff4d6d;
-  background: rgba(0, 0, 0, 0.5);
-  box-shadow: 0 0 15px rgba(255, 77, 109, 0.5);
-  transform: scale(1.05);
-}
-
-.timer {
-  text-align: center;
-  color: #ff8fa3;
-  font-size: 14px;
+  text-shadow: 0 0 20px rgba(255, 107, 139, 0.5);
   margin-bottom: 10px;
+  letter-spacing: 2px;
 }
 
-.timer-value {
+.terms-container .last-update {
+  color: #ff8fa3;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.terms-container .content {
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 77, 109, 0.2);
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 700px;
+  backdrop-filter: blur(10px);
+}
+
+.terms-container .section {
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 77, 109, 0.1);
+}
+
+.terms-container .section:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.terms-container .section h2 {
+  color: #ff6b8b;
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.terms-container .section h2::before {
+  content: "◆";
+  font-size: 0.8rem;
+  color: #c9184a;
+}
+
+.terms-container .section p {
+  color: #e8e8e8;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.terms-container .section ul {
+  list-style: none;
+  margin-top: 10px;
+  padding-left: 0;
+}
+
+.terms-container .section ul li {
+  color: #e8e8e8;
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.terms-container .section ul li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #ff4d6d;
+}
+
+.terms-container .highlight {
+  color: #ff6b8b;
+  font-weight: 600;
+}
+
+.terms-container .accept-button {
+  display: inline-block;
+  background: linear-gradient(135deg, #ff4d6d 0%, #c9184a 100%);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 30px;
+  text-decoration: none;
   font-weight: bold;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+  margin-bottom: 20px;
+}
+
+.terms-container .accept-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 25px rgba(255, 77, 109, 0.6);
+  background: linear-gradient(135deg, #ff6b8b 0%, #ff4d6d 100%);
+}
+
+.terms-container .back-link {
+  text-align: center;
+}
+
+.terms-container .back-link a {
+  color: #ff8fa3;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.terms-container .back-link a:hover {
   color: #ff6b8b;
 }
 
-.timer-progress {
-  width: 100%;
-  height: 4px;
-  background: rgba(255, 77, 109, 0.2);
-  border-radius: 2px;
-  margin: 10px 0 20px;
-  overflow: hidden;
-}
+/* Responsive */
+@media (max-width: 600px) {
+  .terms-container .header h1 {
+    font-size: 1.8rem;
+  }
 
-.timer-bar {
-  height: 100%;
-  background: linear-gradient(90deg, #ff4d6d 0%, #c9184a 100%);
-  border-radius: 2px;
-  transition: width 1s linear;
-}
+  .terms-container .content {
+    padding: 20px;
+  }
 
-.resend-container {
-  text-align: center;
-  margin: 15px 0;
-}
+  .terms-container .section h2 {
+    font-size: 1.1rem;
+  }
 
-.resend-btn {
-  background: rgba(255, 77, 109, 0.2);
-  border: 1px solid rgba(255, 77, 109, 0.4);
-  padding: 10px 20px;
-  font-size: 14px;
-  text-transform: none;
-  letter-spacing: normal;
-}
-
-.resend-btn:hover {
-  background: rgba(255, 77, 109, 0.3);
-  transform: translateY(-1px);
-}
-
-@media (max-width: 480px) {
-  .code-input {
-    width: 45px;
-    height: 55px;
-    font-size: 24px;
+  .terms-container .accept-button {
+    padding: 12px 30px;
+    font-size: 1rem;
   }
 }
+

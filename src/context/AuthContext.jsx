@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import { onAuthStateChanged, signOut, createUserWithEmailAndPassword, updateProfile, signInWithEmailAndPassword, sendPasswordResetEmail, verifyPasswordResetCode, confirmPasswordReset, sendEmailVerification } from "firebase/auth";
-import { auth } from "../Firebase/config";
+import { auth } from "../firebase/config";
+
 
 const AuthContext = createContext();
 
